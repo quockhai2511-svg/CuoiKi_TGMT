@@ -1,0 +1,16 @@
+[project]
+name = "security-cam"
+version = "0.1.0"
+description = "He thong phat hien xam nhap bang AI (YOLOv8)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python>=4.8.0",
+    "ultralytics>=8.0.0",
+]
+
+[project.scripts]
+security-cam = "main:main"
+
+[tool.uv]
+dev-dependencies = []
